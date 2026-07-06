@@ -1,0 +1,156 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 28px;
+  flex-wrap: wrap;
+}
+
+.topbar-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1f2233;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.topbar-search {
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #eef0f5;
+  border-radius: 10px;
+  padding: 10px 16px;
+  color: #b3b6c4;
+  margin-left: 12px;
+}
+
+.topbar-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  width: 100%;
+  color: #1f2233;
+}
+
+.topbar-search input::placeholder {
+  color: #b3b6c4;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
+
+.topbar-flag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  color: #1f2233;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.topbar-flag-emoji {
+  font-size: 16px;
+}
+
+.topbar-bell {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid #eef0f5;
+  background: #fff8ec;
+  color: #f5a623;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.topbar-bell-dot {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ff5c5c;
+  border: 1.5px solid #fff8ec;
+}
+
+.topbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.topbar-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #6c5ce7;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.topbar-profile-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.topbar-profile-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1f2233;
+}
+
+.topbar-profile-role {
+  font-size: 12px;
+  color: #9497a8;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    padding: 16px 16px 12px 64px;
+  }
+
+  .topbar-title {
+    display: none;
+  }
+
+  .topbar-search {
+    margin-left: 0;
+    order: 3;
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .topbar-profile-text {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar-flag-text {
+    display: none;
+  }
+}
